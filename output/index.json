@@ -9,7 +9,7 @@
     {
       "uid": "net.adoptium.java",
       "name": "Adoptium Java",
-      "sha256": "007ee4cd02b9f084f5056ce30addde040f3d0d07b319b20f28c833fc3f00980b"
+      "sha256": "308e589a60b6503a83b4ca527673d318626ff539b6b7e9ddc86c001187c2da69"
     },
     {
       "uid": "net.fabricmc.fabric-loader",
