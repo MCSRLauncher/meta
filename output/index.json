@@ -9,7 +9,7 @@
     {
       "uid": "net.adoptium.java",
       "name": "Adoptium Java",
-      "sha256": "308e589a60b6503a83b4ca527673d318626ff539b6b7e9ddc86c001187c2da69"
+      "sha256": "113e38334b433ee79d919baca82e380bc91d0a541bb902bcbd30d36db8750db6"
     },
     {
       "uid": "net.fabricmc.fabric-loader",
@@ -19,17 +19,17 @@
     {
       "uid": "net.fabricmc.intermediary",
       "name": "Fabric Intermediary",
-      "sha256": "ccaeeeb2afba65d9f50223d1b7f567398c2bf79c52e4afb902b21a987d5356ac"
+      "sha256": "136852687820dddb6ac98634a864b9f054b14f1382648af16ba3548743db9d0d"
     },
     {
       "uid": "net.minecraft",
       "name": "Minecraft",
-      "sha256": "0ac7bc4d94a093ff9952615d136d03072763e8f09942b571c17f639a35d90d2f"
+      "sha256": "ed122487c3a1f57591261ea4ff93399d24454311f3f2a8831a58d1f382178dff"
     },
     {
       "uid": "net.minecraft.java",
       "name": "Vanilla(Mojang) Java",
-      "sha256": "e8b32e150cee2ff8774dd5f9dbfc541fb8a52864d326065863710870b77ea815"
+      "sha256": "4aa173b050edf3a256bbc88e95fe652b90f7604d7a655c44cff0fd35589972c5"
     },
     {
       "uid": "org.graalvm.java",
@@ -44,17 +44,17 @@
     {
       "uid": "org.lwjgl3",
       "name": "LWJGL 3",
-      "sha256": "971a69d9a5c66907c33507dc6777b207c0d089632d914896836ec78bfbf3ac42"
+      "sha256": "2f86e3f1a5df6af3fb6557507f7712622dd2e6b9867b57fb6434cd6a7d4d8266"
     },
     {
       "uid": "org.mcsr.maps.practice",
       "name": "Practice Maps",
-      "sha256": "ad74df4c49165ccfd4c90468828a1b4800ea6c67166e60d0b2eb1fea5a4b717f"
+      "sha256": "5e4e870c547af66b029b22c3ae10bd0cdba3779541a9906a7fb317c6c85ba684"
     },
     {
       "uid": "org.mcsr.mods",
       "name": "Speedrun Mods",
-      "sha256": "da37b147fbaca9a9d06f98e9246da177e039860e77067d040b21295909e7ac84"
+      "sha256": "f614a248ea4eab895c4e51a93f3dbe98cbbc39ce630e29c74a1a19d5665b3911"
     },
     {
       "uid": "org.mcsr.programs",
