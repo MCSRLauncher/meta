@@ -24,7 +24,7 @@
     {
       "uid": "net.minecraft",
       "name": "Minecraft",
-      "sha256": "32cf58b512ea5020c0ad7751cc7c45e61cac9706ada1b00ab4e70a1f0f2f290f"
+      "sha256": "3d88ef7b0faa3b8c734bcb0b5366b032f4d81a9e90ea2179537945a1f7f2e4a1"
     },
     {
       "uid": "net.minecraft.java",
@@ -39,12 +39,12 @@
     {
       "uid": "org.lwjgl",
       "name": "LWJGL 2",
-      "sha256": "2ac6cb5da61a602249c8266987108777929c861efd4658f5f4f5a085301e8f8c"
+      "sha256": "9e354495be84161a691002359dcc0ac9e80dad6cf776890ebc453a2bf45ba538"
     },
     {
       "uid": "org.lwjgl3",
       "name": "LWJGL 3",
-      "sha256": "2f86e3f1a5df6af3fb6557507f7712622dd2e6b9867b57fb6434cd6a7d4d8266"
+      "sha256": "7984202ad648f3838d71ad3948d979382599eecc666c315e1bf84247204ae859"
     },
     {
       "uid": "org.mcsr.maps.practice",
