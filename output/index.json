@@ -19,12 +19,12 @@
     {
       "uid": "net.fabricmc.intermediary",
       "name": "Fabric Intermediary",
-      "sha256": "136852687820dddb6ac98634a864b9f054b14f1382648af16ba3548743db9d0d"
+      "sha256": "722758ae7d8de12f48e41e729e413eca2af2496db624731144607c4d6f2f70bc"
     },
     {
       "uid": "net.minecraft",
       "name": "Minecraft",
-      "sha256": "3d88ef7b0faa3b8c734bcb0b5366b032f4d81a9e90ea2179537945a1f7f2e4a1"
+      "sha256": "8046fe51244bcda6acd65cc6a2d9171b2a5fe0767b95d64478d5b52c8a97feb1"
     },
     {
       "uid": "net.minecraft.java",
@@ -54,7 +54,7 @@
     {
       "uid": "org.mcsr.mods",
       "name": "Speedrun Mods",
-      "sha256": "f614a248ea4eab895c4e51a93f3dbe98cbbc39ce630e29c74a1a19d5665b3911"
+      "sha256": "28598eefdac1c511d8d2377a90efe6b2a3946b25cca0cb1a7e85fbee45c1dbc4"
     },
     {
       "uid": "org.mcsr.programs",
