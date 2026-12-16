@@ -19,12 +19,12 @@
     {
       "uid": "net.fabricmc.intermediary",
       "name": "Fabric Intermediary",
-      "sha256": "722758ae7d8de12f48e41e729e413eca2af2496db624731144607c4d6f2f70bc"
+      "sha256": "f48cf44675a115c22c6c317c323367a55f5f831296c7f84fb0ea912d6412a0e8"
     },
     {
       "uid": "net.minecraft",
       "name": "Minecraft",
-      "sha256": "8046fe51244bcda6acd65cc6a2d9171b2a5fe0767b95d64478d5b52c8a97feb1"
+      "sha256": "2c879b587b84bef9fe982a2787c39990cfd097564cb7e367878bf77b3e4af61a"
     },
     {
       "uid": "net.minecraft.java",
